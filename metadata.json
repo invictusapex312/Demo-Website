@@ -1,0 +1,6 @@
+{
+  "name": "Delhi Indian Street Food",
+  "description": "Indian street food in Warsaw at Wynalazek 2/U10. Explore authentic chaat, samosas, vada pav and spiced chai, open daily 11:00–22:00.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
